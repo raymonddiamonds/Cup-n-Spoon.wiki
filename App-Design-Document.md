@@ -7,32 +7,28 @@ Welcome to the Cup-n-Spoon wiki!
 **Objective:**
 The app connects those who cafe crawl with a variety of nearby local cafes. Users can tap on a set of filters for it to generate a list of recommendations. (wifi, noise-level, vegan-friendly, laptop-friendy, etc). 
 
-[view details of each place]
-
-Audience:
+**Audience:**
 With such a strong cafe culture in Montreal, the app primarily targets the student community of coffee lovers who enjoy their latte while studying. Whether the user wakes up or finishes class, he or she is able to use the app to locate a cafe that suits his/her needs. 
 
-[context of opening the app]
-
-Experience:
+**Experience:**
 As an avid coffee drinker, when I wake up in the morning I want to be able to locate a cafe that fulfills my productivity needs while getting my caffeine fix. 
 
-[user story -- more detail about all the actions involved]
+
 
 Apps to compare: Yelp
+
 ---
 
 
-TECHNICAL
+## **TECHNICAL ASPECTS**
 
-Screens:
-* [list the different screens used in the app]
+**Screens:**
 The first screen would be a table view with individual local cafes taking up each table view cell. Once the user taps on a specific cell, the view controller will segue to a new one with more details on the cafe. The user can then add a review about the cafe (wifi, noise level, couch space etc…).( reviews would need to be flaggable) 
 
 [bullets with sub-bullets for element on screen]
 Add in photos
 
-External services:
+**External services:**
 * [list which APIs or external services will your app use?]
 Yelp API, Instagram API (post MVP), Firebase (reviews)
 
@@ -40,28 +36,29 @@ Views, View Controllers, and other Classes:
 Views:
   *table view cell 
 
-View Controllers:
+**View Controllers:**
   * Table View Controller (listCafeTableViewController) - add properties (IBoutlets, funcs)
   *Regular View Controller (cafeDetailViewController)
   * AddReviewViewController
 
-Other Classes:
+**Other Classes:**
   * ReviewService
   * YelpAPIHelper
   * InstagramAPIHelper
 
 -be able to make changes programmatically to our view controllers
 
-Data models:
+**Data models:**
 * [list all Parse data models your app will need]
 Not sure - maybe firebase for storing reviews?
 Include sample json -- firebase database looks like
 ---
 
-MVP Milestones
-[The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
+**## MVP Milestones**
+_[The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]_
 
-Tasks:
+**Tasks:**
+
 -reading up on appropriate APIs/SDKs (yelp and insta) (2 days)
 -creating list of Cafes to feature (1 day)
 -figure out how to use square tiles (0.5 day)
@@ -72,37 +69,32 @@ Tasks:
 -creating graphics (2 days)
 -implementing firebase (3 days??)
 
-
-
-
-
-
 120 hours
 
-Week 1: planning your app
- Figure out how to implement square tiles) 
- read up on collection views - 1 hour
- decide collection view or table view
-get started on creating the List Cafe View Controller (Th-T)
-create repository and xcode project - few minutes
-create view controller - 45 minutes
-table/collection view with dummy data - 30 minutes
-custom table view cell storyboard - 30-60 minutes
-subclassing table view cell - 60 minutes
-build detailed cafe view controller
-Add appropriate elements to the view controller and connect IBO/IBAs to the VC (textfields/views/buttons) - 30 minutes
-Read up on Yelp API - 3 hours
-Implement the API - 3 hours
-Write out YelpAPIHelper class - 1.5 hour
-Testing - 30 minutes
-Build add review view controller
-Add appropriate elements to the view controller and connect appropriate IBO/IBAs - 30 minutes
-Read up on Yelp Reviews API - 2 hours
-Implement the API - 2 hours
-Set up Firebase - HELLA LONG jk 6 hours
-Read up on it - 1 hour
-Try coding the ReviewService class - 2 hours
-Test the feature
+**Week 1: planning your app**
+- []Figure out how to implement square tiles) - []
+- []read up on collection views - 1 hour
+- []decide collection view or table view
+- []get started on creating the List Cafe View Controller (Th-T)
+- []create repository and xcode project - few minutes
+- []create view controller - 45 minutes
+- []table/collection view with dummy data - 30 minutes
+- []custom table view cell storyboard - 30-60 minutes
+- []subclassing table view cell - 60 minutes
+- []build detailed cafe view controller
+- []dd appropriate elements to the view controller and connect IBO/IBAs to the VC (textfields/views/buttons) - 30 minutes
+- []Read up on Yelp API - 3 hours
+- []Implement the API - 3 hours
+- []Write out YelpAPIHelper class - 1.5 hour
+- []Testing - 30 minutes
+- []Build add review view controller
+- []Add appropriate elements to the view controller and connect appropriate IBO/IBAs - 30 minutes
+- []Read up on Yelp Reviews API - 2 hours
+- []Implement the API - 2 hours
+- []Set up Firebase - HELLA LONG jk 6 hours
+- []Read up on it - 1 hour
+- []Try coding the ReviewService class - 2 hours
+- []Test the feature
 REPEAT
 Test the full reviews function - 45 minutes
 Build info view controller (including the report/flag function)
