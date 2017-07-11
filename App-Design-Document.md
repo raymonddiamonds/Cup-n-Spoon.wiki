@@ -1,6 +1,6 @@
 Welcome to the Cup-n-Spoon wiki!
 
-- [] hi
+- [ ] hi
 
 ## **APP DESIGN**
 
