@@ -1,10 +1,10 @@
 Welcome to the Cup-n-Spoon wiki!
 
-- [x] hi
+- [] hi
 
-APP DESIGN
+**APP DESIGN**
 
-Objective:
+**Objective:**
 The app connects those who cafe crawl with a variety of nearby local cafes. Users can tap on a set of filters for it to generate a list of recommendations. (wifi, noise-level, vegan-friendly, laptop-friendy, etc). 
 
 [view details of each place]
