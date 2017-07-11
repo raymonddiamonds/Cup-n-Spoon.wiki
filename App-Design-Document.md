@@ -24,11 +24,20 @@ Apps to compare: Yelp
 
 **Screens:**
 The first screen would be a table view with individual local cafes taking up each table view cell. Once the user taps on a specific cell, the view controller will segue to a new one with more details on the cafe. The user can then add a review about the cafe (wifi, noise level, couch space etc…).( reviews would need to be flaggable) 
-
 [bullets with sub-bullets for element on screen]
-Add in photos
 
-![img_0635](https://user-images.githubusercontent.com/25166790/28050330-ee3ceb7a-65b1-11e7-904e-8a7dca630a73.JPG)
+## **Paper Prototype Photos**
+
+![img_0585](https://user-images.githubusercontent.com/25166790/28050444-a903fc64-65b2-11e7-9d37-4435a387c1a4.JPG)
+![img_0635](https://user-images.githubusercontent.com/25166790/28050448-a92747e6-65b2-11e7-9897-9c0a4e60e0d0.JPG)
+![img_0636](https://user-images.githubusercontent.com/25166790/28050446-a9123e5a-65b2-11e7-9a0d-4cbc7d25a266.JPG)
+![img_0637](https://user-images.githubusercontent.com/25166790/28050445-a9114810-65b2-11e7-9362-33ceb7fd0259.JPG)
+![img_0638](https://user-images.githubusercontent.com/25166790/28050447-a913897c-65b2-11e7-9bd7-59056a6639a9.JPG)
+
+
+
+
+
 
 
 **External services:**
