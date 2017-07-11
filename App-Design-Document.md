@@ -28,6 +28,9 @@ The first screen would be a table view with individual local cafes taking up eac
 [bullets with sub-bullets for element on screen]
 Add in photos
 
+![img_0635](https://user-images.githubusercontent.com/25166790/28050330-ee3ceb7a-65b1-11e7-904e-8a7dca630a73.JPG)
+
+
 **External services:**
 * [list which APIs or external services will your app use?]
 Yelp API, Instagram API (post MVP), Firebase (reviews)
