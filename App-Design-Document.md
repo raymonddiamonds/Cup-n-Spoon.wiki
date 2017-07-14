@@ -82,21 +82,21 @@ _[The overall milestones of first usable build, core features, and polish are ju
 120 hours
 
 **Week 1: planning your app**
-- [ x ] Figure out how to implement square tiles) - []
-- []read up on collection views - 1 hour
-- []decide collection view or table view
-- []get started on creating the List Cafe View Controller (Th-T)
-- []create repository and xcode project - few minutes
-- []create view controller - 45 minutes
-- []table/collection view with dummy data - 30 minutes
-- []custom table view cell storyboard - 30-60 minutes
-- []subclassing table view cell - 60 minutes
-- []build detailed cafe view controller
-- []dd appropriate elements to the view controller and connect IBO/IBAs to the VC (textfields/views/buttons) - 30 minutes
-- []Read up on Yelp API - 3 hours
-- []Implement the API - 3 hours
-- []Write out YelpAPIHelper class - 1.5 hour
-- []Testing - 30 minutes
+- [x] Figure out how to implement square tiles)
+- [x] read up on collection views - 1 hour
+- [x] decide collection view or table view
+- [x] get started on creating the List Cafe View Controller (Th-T)
+- [x] create repository and xcode project - few minutes
+- [x] create view controller - 45 minutes
+- [x] table/collection view with dummy data - 30 minutes
+- [x] custom table view cell storyboard - 30-60 minutes
+- [x] subclassing table view cell - 60 minutes
+- [x] build detailed cafe view controller
+- [x] dd appropriate elements to the view controller and connect IBO/IBAs to the VC (textfields/views/buttons) - 30 minutes
+- [x] Read up on Yelp API - 3 hours
+- [x] Implement the API - 3 hours
+- [x] Write out YelpAPIHelper class - 1.5 hour
+- [x] Testing - 30 minutes
 - []Build add review view controller
 - []Add appropriate elements to the view controller and connect appropriate IBO/IBAs - 30 minutes
 - []Read up on Yelp Reviews API - 2 hours
