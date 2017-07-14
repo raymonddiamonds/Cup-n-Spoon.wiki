@@ -1,7 +1,5 @@
 Welcome to the Cup-n-Spoon wiki!
 
-- [ ] hi
-
 ## **APP DESIGN**
 
 **Objective:**
@@ -84,7 +82,7 @@ _[The overall milestones of first usable build, core features, and polish are ju
 120 hours
 
 **Week 1: planning your app**
-- []Figure out how to implement square tiles) - []
+- [x]Figure out how to implement square tiles) - []
 - []read up on collection views - 1 hour
 - []decide collection view or table view
 - []get started on creating the List Cafe View Controller (Th-T)
