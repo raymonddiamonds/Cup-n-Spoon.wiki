@@ -97,14 +97,14 @@ _[The overall milestones of first usable build, core features, and polish are ju
 - [x] Implement the API - 3 hours
 - [x] Write out YelpAPIHelper class - 1.5 hour
 - [x] Testing - 30 minutes
-- []Build add review view controller
-- []Add appropriate elements to the view controller and connect appropriate IBO/IBAs - 30 minutes
-- []Read up on Yelp Reviews API - 2 hours
-- []Implement the API - 2 hours
-- []Set up Firebase - HELLA LONG jk 6 hours
-- []Read up on it - 1 hour
-- []Try coding the ReviewService class - 2 hours
-- []Test the feature
+- [] Build add review view controller
+- [x] Add appropriate elements to the view controller and connect appropriate IBO/IBAs - 30 minutes
+- [x] Read up on Yelp Reviews API - 2 hours
+- [x] Implement the API - 2 hours
+- [] Set up Firebase - HELLA LONG jk 6 hours
+- [] Read up on it - 1 hour
+- [] Try coding the ReviewService class - 2 hours
+- [] Test the feature
 REPEAT
 Test the full reviews function - 45 minutes
 Build info view controller (including the report/flag function)
