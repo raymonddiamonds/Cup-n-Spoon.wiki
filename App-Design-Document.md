@@ -62,6 +62,16 @@ Views:
 * [list all Parse data models your app will need]
 Not sure - maybe firebase for storing reviews?
 Include sample json -- firebase database looks like
+
+-cafes
+   -yelp_id
+       -total_ratings_count: 
+       -hashtags
+           -slow_wifi_count: 
+           -fast_wifi_count:
+
+
+
 ---
 
 **## MVP Milestones**
