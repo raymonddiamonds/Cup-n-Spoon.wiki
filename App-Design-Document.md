@@ -63,12 +63,11 @@ Views:
 Not sure - maybe firebase for storing reviews?
 Include sample json -- firebase database looks like
 
--cafes
-   -yelp_id
-       -total_ratings_count: 
-       -hashtags
-           -slow_wifi_count: 
-           -fast_wifi_count:
+- cafes
+   - yelp_id
+       - total_ratings_count: 
+       - hash_slow_wifi_count: 
+       - hash_fast_wifi_count:
 
 
 
